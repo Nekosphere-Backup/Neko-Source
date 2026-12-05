@@ -1,3 +1,8 @@
+> **Mirror backup of [Nekomo-App/Neko-Source](https://github.com/Nekomo-App/Neko-Source)** — mirrored copy for archival; development happens on the original repo.
+> **Fork of [deceptions/no](https://github.com/deceptions/no)** — this backup mirrors a fork; development happens on the upstream repo.
+
+---
+
 <div align="center">
 
 <img src="app/src/main/res/drawable/nekomo_logo.png" alt="Nekomo logo" width="160" height="160" />
